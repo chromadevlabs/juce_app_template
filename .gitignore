@@ -2,3 +2,5 @@ build/
 .vs
 .zed
 .cache
+
+.DS_Store
